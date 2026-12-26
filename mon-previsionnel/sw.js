@@ -1,4 +1,4 @@
-const CACHE = 'mon-previsionnel-dd8db9cb50fa', FICHIERS = ["./assets/index-CViMqPV1.css","./assets/index-DHGcWLL3.js","./icone-180.png","./icone-192.png","./icone-512.png","./index.html","./manifest.webmanifest"]
+const CACHE = 'mon-previsionnel-64dab2d1ea6b', FICHIERS = ["./assets/index-BHn_icrE.css","./assets/index-Cc9Q5-cW.js","./icone-180.png","./icone-192.png","./icone-512.png","./index.html","./manifest.webmanifest"]
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS.map(f => new Request(f, { cache: 'reload' }))))))
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('mon-previsionnel-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())))
 self.addEventListener('message', e => { if (e.data === 'activer') self.skipWaiting() })
